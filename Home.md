@@ -1,3 +1,5 @@
+![peppy](https://github.com/lxsmnsyc/progatory-fabric/assets/2346301/2fae3ad7-3a6d-45f1-b705-548fcf2210d5)
+
 # progatory-fabric
 
 Mod repository for the Official Progatory Minecraft Server
