@@ -31,6 +31,12 @@ Server Address:
 
 Kindly ask the maintainers of this repo to add your UUID on the server whitelist. We will give confirmation if we have whitelisted your UUID on the server.
 
+> Despite installing the correct Fabric loader, I still couldn't connect because it says "incompatible version" of Fabric loader.
+
+TLauncher creates a new custom configuration on the version selection dropdown. Select the one with the correct Minecraft and Fabric loader versions.
+
+On MultiMC, edit the instance and make sure Minecraft and Fabric loader have the correct versions. Save the instance afterwards.
+
 > I have trouble breaking blocks and/or doing certain actions in the game. How do I fix this?
 
 Check your key bindings. It is recommended that you leave the basic controls to default and unbind the other conflicting controls. Then you may bind those controls again should you wish.
